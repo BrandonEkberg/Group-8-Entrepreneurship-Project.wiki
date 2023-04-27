@@ -1,4 +1,4 @@
-# Item 1: Cultural Policy
+# Item 2: Cultural Policy
 
 
 **Core values**
