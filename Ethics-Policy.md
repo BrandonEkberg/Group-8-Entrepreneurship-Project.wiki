@@ -1,4 +1,4 @@
-Item 3: Ethics Policy
+# Item 3: Ethics Policy
 
 ## Core Items 
 ### 1. Establish a robust system of trust and transparency 
