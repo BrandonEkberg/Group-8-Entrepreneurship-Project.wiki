@@ -19,29 +19,35 @@ Increase the percentage of incoming and departing patient calls that include fol
 Patient-centeredness - High-quality treatment guarantees that patient values inform all clinical judgments and is respectful of and attentive to the unique preferences, requirements, and values of each patient. Timeliness - For both those receiving and those providing care, high-quality care reduces wait times and detrimental delays.
 
 Experiment: Observing the increase/decrease of patient satisfaction/outlook on relationship with company prior to and after an increase in communication
+
 (1) Issue a pre-experiment survey to understand how the patients feel about the company prior to the increase in communication. The questions are as follows: 
-On a ranking (least likely/never)1-10(most likely/mostly): 
-How likely are you to recommend Nova Health to others? 
-How satisfied are you with the frequency of follow-ups?
-How well do you feel Nova Health meets your needs? 
-How often do you feel that Nova Health is attentive and punctual? 
-How well do you feel Nova Health aligns with your values? 
-Open Answer: 
-What do you feel that Nova Health can do better to increase patient satisfaction and communication? 
-What is the communication tool you are most comfortable with for doctor-patient follow-up? 
+* On a ranking (least likely/never)1-10(most likely/mostly): 
+> * How likely are you to recommend Nova Health to others? 
+> * How satisfied are you with the frequency of follow-ups?
+> * How well do you feel Nova Health meets your needs? 
+> * How often do you feel that Nova Health is attentive and punctual? 
+> * How well do you feel Nova Health aligns with your values? 
+* Open Answer: 
+> * What do you feel that Nova Health can do better to increase patient satisfaction and communication? 
+> * What is the communication tool you are most comfortable with for doctor-patient follow-up? 
+
 (2) Average of pre-experiment survey: Average out the score for each rank-based question using the answers from the whole survey group. For each rank-based question in the survey, apply appropriate weight in relation to its importance to Nova Health’s mission and objective. Multiply weight by average score for  each rank-based question.  Add all average ranks together and divide by the number of rank-based questions in the survey to get the total average rank for this post-experiment survey.
+
 (3) We will then enter the experiment phase where we will increase communication with patients. This experiment will run for a duration of 3 months. During those 3 months: 
-In order to allow patients to ask questions and professionals to restate crucial points, doctors and company representatives will follow-ups through phone conversations. Many patient portals include secure email, which will be a useful tool for communicating with patients. This method works well for reminding patients to take medication and responding to brief questions for patients who use text messaging. Postal mail will be used to deliver information such as routine lab results and appointment reminders. Reminders and information gathering from patients will both be done with the help of automated calling systems. 
+* In order to allow patients to ask questions and professionals to restate crucial points, doctors and company representatives will follow-ups through phone conversations. Many patient portals include secure email, which will be a useful tool for communicating with patients. This method works well for reminding patients to take medication and responding to brief questions for patients who use text messaging. Postal mail will be used to deliver information such as routine lab results and appointment reminders. Reminders and information gathering from patients will both be done with the help of automated calling systems. 
+
 (4) After the experiment, we follow up with a survey with similar questions to the pre-experiment survey to see if the patient's feeling toward the company has changed in a positive manner and to what degree. The questions are as follows: 
 On a ranking (least likely/never)1-10(most likely/mostly): 
-How likely are you to recommend Nova Health to others? 
-How satisfied are you with the frequency of follow-ups?
-How well do you feel Nova Health meets your needs? 
-How often do you feel that Nova Health is attentive and punctual? 
-How well do you feel Nova Health aligns with your values? 
-Open Answer: 
-What do you feel that Nova Health can do better to increase patient satisfaction and communication? 
-What is the communication tool you are most comfortable with for doctor-patient follow-up? 
+* On a ranking (least likely/never)1-10(most likely/mostly): 
+> * How likely are you to recommend Nova Health to others? 
+> * How satisfied are you with the frequency of follow-ups?
+> * How well do you feel Nova Health meets your needs? 
+> * How often do you feel that Nova Health is attentive and punctual? 
+> * How well do you feel Nova Health aligns with your values? 
+* Open Answer: 
+> * What do you feel that Nova Health can do better to increase patient satisfaction and communication? 
+> * What is the communication tool you are most comfortable with for doctor-patient follow-up? 
+
 (5) Average of post-experiment survey: Average out the score for each rank-based question using the answers from the whole survey group. For each rank-based question in the survey, apply appropriate weight in relation to its importance to Nova Health’s mission and objective. Multiply weight by average score for  each rank-based question. Add all average ranks together and divide by the number of rank-based questions in the survey to get the total average rank for this post-experiment survey.
 
 
