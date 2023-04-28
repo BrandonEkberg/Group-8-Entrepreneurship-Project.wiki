@@ -21,15 +21,17 @@ Patient-centeredness - High-quality treatment guarantees that patient values inf
 Experiment: Observing the increase/decrease of patient satisfaction/outlook on relationship with company prior to and after an increase in communication
 
 (1) Issue a pre-experiment survey to understand how the patients feel about the company prior to the increase in communication. The questions are as follows: 
-* On a ranking (least likely/never)1-10(most likely/mostly): 
-> * How likely are you to recommend Nova Health to others? 
-> * How satisfied are you with the frequency of follow-ups?
-> * How well do you feel Nova Health meets your needs? 
-> * How often do you feel that Nova Health is attentive and punctual? 
-> * How well do you feel Nova Health aligns with your values? 
-* Open Answer: 
-> * What do you feel that Nova Health can do better to increase patient satisfaction and communication? 
-> * What is the communication tool you are most comfortable with for doctor-patient follow-up? 
+
+On a ranking (least likely/never)1-10(most likely/mostly): 
+* How likely are you to recommend Nova Health to others? 
+* How satisfied are you with the frequency of follow-ups?
+* How well do you feel Nova Health meets your needs? 
+* How often do you feel that Nova Health is attentive and punctual? 
+* How well do you feel Nova Health aligns with your values? 
+
+Open Answer questions: 
+* What do you feel that Nova Health can do better to increase patient satisfaction and communication? 
+* What is the communication tool you are most comfortable with for doctor-patient follow-up? 
 
 (2) Average of pre-experiment survey: Average out the score for each rank-based question using the answers from the whole survey group. For each rank-based question in the survey, apply appropriate weight in relation to its importance to Nova Health’s mission and objective. Multiply weight by average score for  each rank-based question.  Add all average ranks together and divide by the number of rank-based questions in the survey to get the total average rank for this post-experiment survey.
 
