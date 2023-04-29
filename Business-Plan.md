@@ -4,7 +4,7 @@
 
 ## Long-term Vision Statement
 ### What are the goals? 
-* Continuing to advance robotic technology for surgery. Making sure that surgery strives to always focus on precision and efficiently.
+* Continuing to advance robotic technology for surgery. Making sure that surgery strives to always focus on precision and efficiency.
 * To continue to broaden the scope of what kinds of surgery our robotic technology specializes in.
 * To provide high quality education and training so that technology for surgery is used correctly by the surgeons.
 * To have a research and development team focused on developing cutting-edge technology in the field of surgical robots.
